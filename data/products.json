@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "title": "Cocina Moderna a Medida",
+      "description": "Diseño funcional, minimalista, con herrajes de alta calidad y acabados personalizados.",
+      "image": "images/cocina-moderna-a-medida.jpg",
+      "alt": "Cocina moderna a medida en Concordia"
+    },
+    {
+      "title": "Banco Tapizado Moderno Negro",
+      "description": "Estructura en madera con tapizado premium. Perfecto para living, pasillo o entrada.",
+      "image": "images/banco-tapizado-negro.jpg",
+      "alt": "Banco tapizado moderno negro"
+    },
+    {
+      "title": "Mesa Redonda Patas Cruzadas",
+      "description": "Madera maciza de gran resistencia. Medidas y terminación a elección del cliente.",
+      "image": "images/mesa-comedor-redonda-patas-cruzadas.jpg",
+      "alt": "Mesa de comedor redonda patas cruzadas"
+    },
+    {
+      "title": "Placard / Armario Empotrado",
+      "description": "Diseño interior optimizado, puertas corredizas o abatibles según necesidad.",
+      "image": "images/placard-empotrado-a-medida.jpg",
+      "alt": "Placard empotrado a medida"
+    },
+    {
+      "title": "Puerta Interior en Madera Sólida",
+      "description": "Terminación rústica o lisa. Ideal para dormitorios, baños o accesos internos.",
+      "image": "images/puerta-madera-interior-solida.jpg",
+      "alt": "Puerta interior en madera sólida"
+    },
+    {
+      "title": "Vanitorio Rústico Flotante",
+      "description": "Doble bacha, madera natural con estilo campestre-moderno. Muy solicitado en baños.",
+      "image": "images/vanitorio-rustico-doble-bacha.jpg",
+      "alt": "Vanitorio rústico flotante doble bacha"
+    }
+  ]
+}

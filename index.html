@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Carpintería Trinidad - Muebles y Trabajos en Madera a Medida</title>
+  <meta name="description" content="Carpintería artesanal en Concordia, Entre Ríos. Muebles a medida, cocinas, placares, vanitorios, mesas, puertas y restauraciones en madera maciza y melamina."/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome para ícono de Instagram -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <h1>Carpintería Trinidad</h1>
+      <p>Muebles a medida • Concordia, Entre Ríos</p>
+    </div>
+    <nav>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#sobre-nosotros">Sobre Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h2>Trabajos personalizados en madera de calidad</h2>
+    <p>Cocinas, placares, mesas, vanitorios y más. Presupuesto sin cargo en Concordia y zona.</p>
+    <a href="#catalogo" class="btn">Ver nuestros trabajos</a>
+  </section>
+
+  <section id="sobre-nosotros">
+    <h2>Sobre Carpintería Trinidad</h2>
+    <p>Taller familiar ubicado en Av. Unión 8910, Concordia, Entre Ríos. Nos especializamos en:</p>
+    <ul>
+      <li>Muebles y cocinas a medida</li>
+      <li>Placares y armarios empotrados</li>
+      <li>Vanitorios y mesadas de baño</li>
+      <li>Mesas, sillas y bancos</li>
+      <li>Puertas interiores y exteriores</li>
+      <li>Restauraciones, laqueados y pintados</li>
+    </ul>
+    <p>Utilizamos madera maciza, melamina de primera y herrajes de calidad para durabilidad y diseño.</p>
+  </section>
+
+  <section id="catalogo">
+    <h2>Nuestro Catálogo de Trabajos Realizados</h2>
+    <div class="grid" id="productos-grid">
+      <p style="grid-column: 1 / -1; text-align: center; padding: 3rem 0; color: #666;">Cargando catálogo...</p>
+    </div>
+  </section>
+
+  <!-- Modal de contacto -->
+  <div id="modal-interes" class="modal" style="display:none;">
+    <div class="modal-content">
+      <span class="close-modal" onclick="cerrarModal()">&times;</span>
+      <h2>¡Nos interesa saber de vos!</h2>
+      <p>Dejanos tu nombre y teléfono para que Rodrigo te contacte lo antes posible.</p>
+      
+      <form id="form-contacto">
+        <label for="nombre">Nombre completo *</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juan Pérez">
+
+        <label for="telefono">Teléfono / WhatsApp *</label>
+        <input type="tel" id="telefono" name="telefono" required placeholder="Ej: +5493454178413">
+
+        <input type="hidden" id="producto-modal" name="producto">
+        <input type="hidden" id="descripcion-modal" name="descripcion">
+
+        <button type="submit" class="btn-enviar">Enviar consulta</button>
+      </form>
+    </div>
+  </div>
+
+  <footer id="contacto">
+    <h2>Contacto Rápido</h2>
+    <p>📍 Av. Unión 8910, Concordia, Entre Ríos</p>
+    <p>Seleccioná cualquier trabajo que te interese y te contactamos en breve para cotizar.</p>
+
+    <!-- Botón visible a Instagram -->
+    <a href="https://www.instagram.com/carpinteriatrinidad/" target="_blank" class="btn-ig">
+      <i class="fab fa-instagram"></i> Seguinos en Instagram
+    </a>
+
+    <!-- WhatsApp flotante -->
+    <a href="https://wa.me/5493454178413?text=Hola%20Rodrigo%2C%20vi%20tu%20página%20y%20me%20interesa%20un%20trabajo%20de%20Carpintería%20Trinidad" 
+       target="_blank" 
+       style="position:fixed;bottom:20px;right:20px;z-index:1000;">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="60" height="60">
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
